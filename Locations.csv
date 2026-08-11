@@ -1,0 +1,31 @@
+Location,State/Province,Country,New Team,Takeover,Has hosted a game
+Toronto,Ontario,Canada,False,False,True
+Ottawa,Ontario,Canada,False,False,True
+Lowell,Massachusetts,United States,False,False,True
+Bridgeport,Connecticut,United States,False,True,True
+St. Paul,Minnesota,United States,False,False,True
+Elmont,New York,United States,False,True,True
+Montreal,Quebec,Canada,False,False,True
+Laval,Quebec,Canada,False,False,True
+Minneapolis,Minnesota,United States,False,True,True
+Detroit,Michigan,United States,True,True,True
+Pittsburgh,Pennsylvania,United States,False,True,True
+Newark,New Jersey,United States,False,False,True
+Seattle,Washington,United States,False,False,True
+Vancouver,British Columbia,Canada,False,False,True
+Denver,Colorado,United States,False,True,True
+Quebec City,Quebec,Canada,False,True,True
+Edmonton,Alberta,Canada,False,True,True
+Buffalo,New York,United States,False,True,True
+Raleigh,North Carolina,United States,False,True,True
+Boston,Massachusetts,United States,False,False,True
+St. Louis,Missouri,United States,False,True,True
+Halifax,Nova Scotia,Canada,False,True,True
+Chicago,Illinois,United States,False,True,True
+San Jose,California,United States,True,False,False
+Hamilton,Ontario,Canada,True,True,True
+Washington,District of Columbia,United States,False,True,True
+Winnipeg,Manitoba,Canada,False,True,True
+Calgary,Alberta,Canada,False,True,True
+New York,New York,United States,False,False,True
+Las Vegas,Nevada,United States,True,False,False

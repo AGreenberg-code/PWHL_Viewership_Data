@@ -1,0 +1,37 @@
+Date,Venue,Location,Team 1,Team 2,Attendance,Season,State/Province,Country,Takeover,New Team,Capacity,Attendance_perc,view_count
+2024-01-05,Total Mortgage Arena,Bridgeport,Toronto,New York,2152,1,Connecticut,United States,True,False,8500,0.2531764705882353,2204
+2024-01-10,UBS Arena,Elmont,Montreal,New York,2201,1,New York,United States,True,False,17250,0.12759420289855072,1787
+2024-01-28,Total Mortgage Arena,Bridgeport,Minnesota,New York,2393,1,Connecticut,United States,True,False,8500,0.28152941176470586,3750
+2024-02-21,UBS Arena,Elmont,Montreal,New York,2128,1,New York,United States,True,False,17250,0.12336231884057972,8517
+2024-02-27,3M Arena at Mariucci,Minneapolis,Toronto,Minnesota,2718,1,Minnesota,United States,True,False,10257,0.2649897630886224,3309
+2024-03-03,UBS Arena,Elmont,Minnesota,New York,4459,1,New York,United States,True,False,17250,0.2584927536231884,2861
+2024-03-06,Total Mortgage Arena,Bridgeport,Montreal,New York,728,1,Connecticut,United States,True,False,8500,0.08564705882352941,4035
+2024-03-16,Little Caesars Arena,Detroit,Ottawa,Boston,13736,1,Michigan,United States,True,True,19515,0.7038688188572892,4104
+2024-03-17,PPG Paints Arena,Pittsburgh,Toronto,Montreal,8850,1,Pennsylvania,United States,True,False,18187,0.4866113157750041,5039
+2024-03-20,Total Mortgage Arena,Bridgeport,Ottawa,New York,1702,1,Connecticut,United States,True,False,8500,0.20023529411764707,2617
+2024-03-25,UBS Arena,Elmont,Boston,New York,2834,1,New York,United States,True,False,17250,0.16428985507246377,4943
+2024-04-28,UBS Arena,Elmont,Toronto,New York,1668,1,New York,United States,True,False,17250,0.09669565217391304,3041
+2024-05-04,UBS Arena,Elmont,Minnesota,New York,1563,1,New York,United States,True,False,17250,0.09060869565217392,1418
+2025-01-12,Ball Arena,Denver,Montreal,Minnesota,14018,2,Colorado,United States,True,False,18007,0.7784750374854223,7292
+2025-01-19,Videotron Centre,Quebec City,Ottawa,Montreal,18259,2,Quebec,Canada,True,False,18259,1.0,6452
+2025-02-16,Rogers Place,Edmonton,Toronto,Ottawa,17518,2,Alberta,Canada,True,False,18347,0.9548155011718538,2697
+2025-02-23,KeyBank Center,Buffalo,Boston,New York,8512,2,New York,United States,True,False,19070,0.4463555322496067,3584
+2025-03-07,Lenovo Center,Raleigh,Ottawa,Minnesota,10782,2,North Carolina,United States,True,False,18700,0.5765775401069518,1154
+2025-03-16,Little Caesars Arena,Detroit,Minnesota,New York,14288,2,Michigan,United States,True,True,19515,0.7321547527542915,1554
+2025-03-29,Enterprise Center,St. Louis,Ottawa,Boston,8578,2,Missouri,United States,True,False,18096,0.474027409372237,1693
+2025-12-17,Scotiabank Centre,Halifax,Montreal,Toronto,10438,3,Nova Scotia,Canada,True,False,10595,0.985181689476168,6865
+2025-12-21,Allstate Arena,Chicago,Ottawa,Minnesota,7238,3,Illinois,United States,True,False,16600,0.4360240963855422,4717
+2025-12-27,Rogers Place,Edmonton,Minnesota,Vancouver,10264,3,Alberta,Canada,True,False,18347,0.5594375102196545,5500
+2025-12-28,American Airlines Center,Dallas,Seattle,New York,8514,3,Texas,United States,True,False,18532,0.45942154111806605,6300
+2026-01-03,TD Coliseum,Hamilton,Seattle,Toronto,16012,3,Ontario,Canada,True,True,16386,0.9771756377395338,4234
+2026-01-03,Little Caesars Arena,Detroit,Vancouver,Boston,9624,3,Michigan,United States,True,True,19515,0.4931591083781706,3836
+2026-01-11,Scotiabank Centre,Halifax,Ottawa,Boston,10452,3,Nova Scotia,Canada,True,False,10595,0.9865030674846625,3875
+2026-01-11,Videotron Centre,Quebec City,Vancouver,Montreal,14624,3,Quebec,Canada,True,False,18259,0.8009200942001204,5110
+2026-01-18,Capital One Arena,Washington,Montreal,New York,17228,3,District of Columbia,United States,True,False,18506,0.930941316329839,8345
+2026-01-25,Ball Arena,Denver,Vancouver,Seattle,11612,3,Colorado,United States,True,False,18007,0.6448603320930749,5098
+2026-03-15,Ball Arena,Denver,New York,Minnesota,15512,3,Colorado,United States,True,False,18007,0.861442772255234,3413
+2026-03-22,Canada Life Centre,Winnipeg,Montreal,Ottawa,15225,3,Manitoba,Canada,True,False,15225,1.0,4840
+2026-03-25,Allstate Arena,Chicago,New York,Seattle,10006,3,Illinois,United States,True,False,16600,0.6027710843373494,3510
+2026-03-28,Little Caesars Arena,Detroit,New York,Montreal,15938,3,Michigan,United States,True,True,19515,0.8167050986420702,7233
+2026-04-01,Scotiabank Saddledome,Calgary,Toronto,Ottawa,16150,3,Alberta,Canada,True,False,19289,0.8372647622997563,4009
+2026-04-07,Rogers Place,Edmonton,Boston,Vancouver,10794,3,Alberta,Canada,True,False,18347,0.588325066768409,4121
