@@ -1,16 +1,13 @@
 Location,State/Province,Country,New Team,Takeover,Has hosted a game
 Toronto,Ontario,Canada,False,False,True
 Ottawa,Ontario,Canada,False,False,True
-Lowell,Massachusetts,United States,False,False,True
 Bridgeport,Connecticut,United States,False,True,True
 St. Paul,Minnesota,United States,False,False,True
 Elmont,New York,United States,False,True,True
 Montreal,Quebec,Canada,False,False,True
-Laval,Quebec,Canada,False,False,True
 Minneapolis,Minnesota,United States,False,True,True
 Detroit,Michigan,United States,True,True,True
 Pittsburgh,Pennsylvania,United States,False,True,True
-Newark,New Jersey,United States,False,False,True
 Seattle,Washington,United States,False,False,True
 Vancouver,British Columbia,Canada,False,False,True
 Denver,Colorado,United States,False,True,True
